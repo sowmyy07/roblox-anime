@@ -1,4 +1,4 @@
-# roblox-shorts-studio
+# roblox-anime
 
 > **Engine:** production moved to **Godot 4.7** (`project.godot`, main scene `res://demos/animation_gallery.tscn`).
 > See `docs/animation_library.md` for the character animation library, gallery and tests.

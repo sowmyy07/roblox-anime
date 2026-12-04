@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://sets/living_room_set.gd" id="1_c1ac7"]
+
+[node name="LivingRoom" type="Node3D" unique_id=1896567358]
+script = ExtResource("1_c1ac7")

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CharacterAccessory" format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="1_rg57c"]
+
+[resource]
+script = ExtResource("1_rg57c")
+kind = "headphones_over"
+color = Color(0.1254902, 0.13333334, 0.15686275, 1)
+accent_color = Color(0.09803922, 0.827451, 0.77254903, 1)

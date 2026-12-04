@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CharacterAccessory" format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="1_q0dgi"]
+
+[resource]
+script = ExtResource("1_q0dgi")
+kind = "hair_side_part"
+color = Color(0.101960786, 0.078431375, 0.0627451, 1)

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://characters/base/character_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="2_acc"]
+
+[node name="Noob" instance=ExtResource("1_base")]
+skin_color = Color(0.9607843, 0.8039216, 0.1882353, 1)
+shirt_color = Color(0.11764706, 0.43529412, 0.8509804, 1)
+sleeves = 0
+pants_color = Color(0.29803923, 0.6862745, 0.24313726, 1)
+shoe_color = Color(0.23921569, 0.54901963, 0.19607843, 1)
+expression = "cheer"
+brow_weight = 1.1
+accessories = Array[ExtResource("2_acc")]([])

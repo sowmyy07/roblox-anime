@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://previews/catalog_gallery.gd" id="1_3l4rf"]
+[ext_resource type="Script" path="res://sets/baseplate_set.gd" id="2_x7dah"]
+
+[node name="CatalogGallery" type="Node3D" unique_id=1567954915]
+script = ExtResource("1_3l4rf")
+
+[node name="Baseplate" type="Node3D" parent="." unique_id=1389451071]
+script = ExtResource("2_x7dah")
+with_environment = true
+
+[node name="Camera" type="Camera3D" parent="." unique_id=909362078]
+transform = Transform3D(1, 0, 0, 0, 0.9941022, 0.108447514, 0, -0.108447514, 0.9941022, 0, 5, 22)
+fov = 40.0

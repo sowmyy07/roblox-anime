@@ -9,3 +9,10 @@ references/*/frames/
 # rendered output and intermediate frames
 output/**
 !output/.gitkeep
+
+# Godot editor cache
+.godot/
+
+# third-party material kept local only (not ours to publish)
+references/**/*.zip
+assets/characters/source/

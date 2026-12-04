@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CharacterAccessory" format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="1_bpu6d"]
+
+[resource]
+script = ExtResource("1_bpu6d")
+kind = "cape"
+color = Color(0.22745098, 0.078431375, 0.3137255, 1)
+accent_color = Color(0.7019608, 0.07058824, 0.18039216, 1)

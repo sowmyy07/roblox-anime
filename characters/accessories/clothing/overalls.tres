@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CharacterAccessory" format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="1_nt6yc"]
+
+[resource]
+script = ExtResource("1_nt6yc")
+kind = "overalls"
+color = Color(0.22745098, 0.43529412, 0.8156863, 1)

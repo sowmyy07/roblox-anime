@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CharacterAccessory" format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="1_00hc6"]
+
+[resource]
+script = ExtResource("1_00hc6")
+kind = "wristband"
+color = Color(0.06666667, 0.07058824, 0.078431375, 1)
+accent_color = Color(1, 0.23137255, 0.23137255, 1)

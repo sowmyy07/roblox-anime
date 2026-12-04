@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://sets/party_room_set.gd" id="1_o7bck"]
+
+[node name="PartyRoom" type="Node3D" unique_id=2097016448]
+script = ExtResource("1_o7bck")
+with_environment = true

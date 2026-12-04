@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CharacterAccessory" format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="1_dpl5t"]
+
+[resource]
+script = ExtResource("1_dpl5t")
+kind = "hair_messy_locks"
+color = Color(0.08235294, 0.08235294, 0.101960786, 1)

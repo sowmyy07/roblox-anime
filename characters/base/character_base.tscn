@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_base.gd" id="1_glpig"]
+
+[node name="CharacterBase" type="Node3D" unique_id=1917914863]
+script = ExtResource("1_glpig")
+
+[node name="Hips" type="Node3D" parent="." unique_id=1813039587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="Torso" type="Node3D" parent="Hips" unique_id=1737959082]
+
+[node name="Neck" type="Node3D" parent="Hips/Torso" unique_id=1444571295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="Head" type="Node3D" parent="Hips/Torso/Neck" unique_id=1637391252]
+
+[node name="UpperArmL" type="Node3D" parent="Hips/Torso" unique_id=1488836521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.51, 1.85, 0)
+
+[node name="LowerArmL" type="Node3D" parent="Hips/Torso/UpperArmL" unique_id=1647928716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85, 0)
+
+[node name="HandL" type="Node3D" parent="Hips/Torso/UpperArmL/LowerArmL" unique_id=1181595984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.7, 0)
+
+[node name="UpperArmR" type="Node3D" parent="Hips/Torso" unique_id=1016758988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.51, 1.85, 0)
+
+[node name="LowerArmR" type="Node3D" parent="Hips/Torso/UpperArmR" unique_id=1471064551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85, 0)
+
+[node name="HandR" type="Node3D" parent="Hips/Torso/UpperArmR/LowerArmR" unique_id=210423583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.7, 0)
+
+[node name="UpperLegL" type="Node3D" parent="Hips" unique_id=996720152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0)
+
+[node name="LowerLegL" type="Node3D" parent="Hips/UpperLegL" unique_id=449156559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.95, 0)
+
+[node name="FootL" type="Node3D" parent="Hips/UpperLegL/LowerLegL" unique_id=187478362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.78, 0)
+
+[node name="UpperLegR" type="Node3D" parent="Hips" unique_id=2144925770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 0)
+
+[node name="LowerLegR" type="Node3D" parent="Hips/UpperLegR" unique_id=89563439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.95, 0)
+
+[node name="FootR" type="Node3D" parent="Hips/UpperLegR/LowerLegR" unique_id=1334332213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.78, 0)

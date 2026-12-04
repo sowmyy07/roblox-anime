@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://characters/base/character_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="2_acc"]
+
+[sub_resource type="Resource" id="acc_0"]
+script = ExtResource("2_acc")
+kind = "hair_widow_peak"
+color = Color(0.05490196, 0.043137256, 0.07058824, 1)
+
+[sub_resource type="Resource" id="acc_1"]
+script = ExtResource("2_acc")
+kind = "cape"
+color = Color(0.22745098, 0.078431375, 0.3137255, 1)
+accent_color = Color(0.7019608, 0.07058824, 0.18039216, 1)
+
+[sub_resource type="Resource" id="acc_2"]
+script = ExtResource("2_acc")
+kind = "emblem"
+color = Color(0.16862746, 0.09411765, 0.21960784, 1)
+accent_color = Color(0.7019608, 0.07058824, 0.18039216, 1)
+
+[sub_resource type="Resource" id="acc_3"]
+script = ExtResource("2_acc")
+kind = "gloves"
+color = Color(0.06666667, 0.0627451, 0.078431375, 1)
+
+[sub_resource type="Resource" id="acc_4"]
+script = ExtResource("2_acc")
+kind = "boots"
+color = Color(0.043137256, 0.043137256, 0.050980393, 1)
+
+[node name="Villain" instance=ExtResource("1_base")]
+skin_color = Color(0.8117647, 0.7647059, 0.8509804, 1)
+shirt_color = Color(0.16862746, 0.09411765, 0.21960784, 1)
+sleeves = 2
+pants_color = Color(0.09019608, 0.0627451, 0.11764706, 1)
+shoe_color = Color(0.043137256, 0.043137256, 0.050980393, 1)
+expression = "evil_grin"
+brow_weight = 2.2
+accessories = Array[ExtResource("2_acc")]([SubResource("acc_0"), SubResource("acc_1"), SubResource("acc_2"), SubResource("acc_3"), SubResource("acc_4")])

@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://sets/baseplate_set.gd" id="1_0e35a"]
+
+[node name="Baseplate" type="Node3D" unique_id=51790100]
+script = ExtResource("1_0e35a")
+with_environment = true

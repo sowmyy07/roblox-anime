@@ -1,0 +1,136 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://previews/character_gallery.gd" id="1_loh7x"]
+[ext_resource type="Script" path="res://sets/living_room_set.gd" id="2_qf3u5"]
+[ext_resource type="PackedScene" path="res://characters/noob/noob.tscn" id="3_3ujjs"]
+[ext_resource type="PackedScene" path="res://characters/pro/pro.tscn" id="4_obwhc"]
+[ext_resource type="PackedScene" path="res://characters/rich_guy/rich_guy.tscn" id="5_skydt"]
+[ext_resource type="PackedScene" path="res://characters/nerd/nerd.tscn" id="6_30jwe"]
+[ext_resource type="PackedScene" path="res://characters/villain/villain.tscn" id="7_rlly8"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mo6em"]
+sky_top_color = Color(0.18431373, 0.5254902, 0.9019608, 1)
+sky_horizon_color = Color(0.6627451, 0.8627451, 1, 1)
+ground_bottom_color = Color(0.37254903, 0.627451, 0.29803923, 1)
+ground_horizon_color = Color(0.6627451, 0.8627451, 1, 1)
+
+[sub_resource type="Sky" id="Sky_csdr5"]
+sky_material = SubResource("ProceduralSkyMaterial_mo6em")
+
+[sub_resource type="Environment" id="Environment_o2p34"]
+background_mode = 2
+sky = SubResource("Sky_csdr5")
+ambient_light_source = 2
+ambient_light_color = Color(0.9137255, 0.89411765, 0.8627451, 1)
+ambient_light_energy = 0.5
+reflected_light_source = 2
+tonemap_mode = 2
+tonemap_white = 5.0
+ssao_enabled = true
+ssao_radius = 0.7
+ssao_intensity = 2.2
+ssil_enabled = true
+ssil_intensity = 0.8
+glow_enabled = true
+glow_intensity = 0.35
+glow_bloom = 0.04
+glow_hdr_threshold = 1.1
+adjustment_enabled = true
+adjustment_brightness = 0.97
+adjustment_contrast = 1.18
+adjustment_saturation = 1.5
+
+[node name="CharacterGallery" type="Node3D" unique_id=491290315]
+script = ExtResource("1_loh7x")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1706853073]
+environment = SubResource("Environment_o2p34")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="." unique_id=2042481824]
+transform = Transform3D(0.8320503, 0.37655503, -0.40730655, 0, 0.7342823, 0.6788442, 0.5547002, -0.56483257, 0.6109598, -6, 10, 9)
+light_color = Color(1, 0.9411765, 0.8392157, 1)
+light_energy = 1.6
+light_angular_distance = 1.5
+shadow_enabled = true
+shadow_opacity = 0.75
+shadow_blur = 2.0
+directional_shadow_max_distance = 60.0
+
+[node name="FillLight" type="DirectionalLight3D" parent="." unique_id=217979148]
+transform = Transform3D(0.70710677, -0.23570226, 0.6666667, 0, 0.94280905, 0.33333334, -0.70710677, -0.23570226, 0.6666667, 8, 4, 8)
+light_color = Color(0.9, 0.94, 1, 1)
+light_energy = 0.35
+
+[node name="RimLight" type="DirectionalLight3D" parent="." unique_id=1388672414]
+transform = Transform3D(-0.98639387, -0.09032775, 0.13736056, 0, 0.83553165, 0.54944223, -0.16439898, 0.54196644, -0.8241634, 2, 8, -12)
+light_color = Color(1, 0.98, 0.94, 1)
+light_energy = 0.6
+
+[node name="LivingRoom" type="Node3D" parent="." unique_id=1623169687]
+script = ExtResource("2_qf3u5")
+
+[node name="Camera" type="Camera3D" parent="." unique_id=804405802]
+transform = Transform3D(1, 0, 0, 0, 0.9946184, 0.103606105, 0, -0.103606105, 0.9946184, 0, 4.3, 9.4)
+fov = 52.0
+
+[node name="Characters" type="Node3D" parent="." unique_id=598909134]
+
+[node name="Noob" parent="Characters" unique_id=1099296755 instance=ExtResource("3_3ujjs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.6, 0, -5)
+
+[node name="Label" type="Label3D" parent="Characters" unique_id=1957401882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.6, 6.9, -5)
+pixel_size = 0.006
+modulate = Color(0.22745098, 0.24705882, 0.2901961, 1)
+outline_modulate = Color(1, 1, 1, 0.9)
+text = "NOOB"
+font_size = 56
+outline_size = 14
+
+[node name="Pro" parent="Characters" unique_id=238054715 instance=ExtResource("4_obwhc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8, 0, -5)
+
+[node name="@Label3D@2" type="Label3D" parent="Characters" unique_id=778108831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8, 6.9, -5)
+pixel_size = 0.006
+modulate = Color(0.22745098, 0.24705882, 0.2901961, 1)
+outline_modulate = Color(1, 1, 1, 0.9)
+text = "PRO"
+font_size = 56
+outline_size = 14
+
+[node name="RichGuy" parent="Characters" unique_id=1097033665 instance=ExtResource("5_skydt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5)
+
+[node name="@Label3D@3" type="Label3D" parent="Characters" unique_id=1354235961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.9, -5)
+pixel_size = 0.006
+modulate = Color(0.22745098, 0.24705882, 0.2901961, 1)
+outline_modulate = Color(1, 1, 1, 0.9)
+text = "RICH GUY"
+font_size = 56
+outline_size = 14
+
+[node name="Nerd" parent="Characters" unique_id=1800173379 instance=ExtResource("6_30jwe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 0, -5)
+
+[node name="@Label3D@4" type="Label3D" parent="Characters" unique_id=1253967595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 6.9, -5)
+pixel_size = 0.006
+modulate = Color(0.22745098, 0.24705882, 0.2901961, 1)
+outline_modulate = Color(1, 1, 1, 0.9)
+text = "NERD"
+font_size = 56
+outline_size = 14
+
+[node name="Villain" parent="Characters" unique_id=1789325557 instance=ExtResource("7_rlly8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.6, 0, -5)
+
+[node name="@Label3D@5" type="Label3D" parent="Characters" unique_id=1974895176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.6, 6.9, -5)
+pixel_size = 0.006
+modulate = Color(0.22745098, 0.24705882, 0.2901961, 1)
+outline_modulate = Color(1, 1, 1, 0.9)
+text = "VILLAIN"
+font_size = 56
+outline_size = 14

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CharacterAccessory" format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="1_ytt3l"]
+
+[resource]
+script = ExtResource("1_ytt3l")
+kind = "varsity_jacket"
+color = Color(0.47843137, 0.078431375, 0.1254902, 1)
+accent_color = Color(0.9490196, 0.9490196, 0.9490196, 1)

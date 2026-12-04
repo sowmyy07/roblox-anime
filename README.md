@@ -1,5 +1,11 @@
 # roblox-shorts-studio
 
+> **Engine:** production moved to **Godot 4.7** (`project.godot`, main scene `res://demos/animation_gallery.tscn`).
+> See `docs/animation_library.md` for the character animation library, gallery and tests.
+> Phase 1 blocky characters (noob, pro, rich_guy, nerd, villain): `docs/character_design_spec.md`, gallery `res://previews/character_gallery.tscn`.
+> Catalog-style original set (bodies, hair, hats, clothing, makeup, backgrounds, .glb exports): `docs/catalog_style_guide.md`, browser `res://previews/catalog_gallery.tscn`.
+> The Three.js/Vite files from Phase 0 are kept unchanged below for reference.
+
 Roblox-style 3D animated shorts built with Three.js + Theatre.js, rendered frame by frame in headless Chrome and encoded with FFmpeg.
 
 ## Requirements

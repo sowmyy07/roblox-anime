@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CharacterAccessory" format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="1_6tya8"]
+
+[resource]
+script = ExtResource("1_6tya8")
+kind = "glasses_square"
+color = Color(0.16470589, 0.11764706, 0.08627451, 1)

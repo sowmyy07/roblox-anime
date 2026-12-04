@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CharacterAccessory" format=3]
+
+[ext_resource type="Script" path="res://characters/base/character_accessory.gd" id="1_ovy7k"]
+
+[resource]
+script = ExtResource("1_ovy7k")
+kind = "skirt"
+color = Color(1, 0.47843137, 0.7137255, 1)
+accent_color = Color(1, 1, 1, 1)

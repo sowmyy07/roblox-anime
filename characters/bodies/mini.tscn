@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://characters/base/character_base.tscn" id="1_base"]
+
+[node name="MiniBody" instance=ExtResource("1_base")]
+body_type = 2
+skin_color = Color(0.8509804, 0.8392157, 0.8156863, 1)
+shirt_color = Color(0.56078434, 0.6627451, 0.8392157, 1)
+pants_color = Color(0.3019608, 0.43529412, 0.6901961, 1)
+shoe_color = Color(0.22745098, 0.30980393, 0.5019608, 1)

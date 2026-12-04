@@ -1,0 +1,26 @@
+{
+  "name": "roblox-shorts-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Roblox-style 3D animated shorts: Three.js + Theatre.js, rendered frame by frame and encoded with FFmpeg.",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "studio": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check:env": "node tools/check-env.mjs",
+    "smoke": "node tools/smoke-render.mjs"
+  },
+  "dependencies": {
+    "@theatre/core": "0.7.2",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@theatre/studio": "0.7.2",
+    "puppeteer-core": "24.43.1",
+    "vite": "8.4.1"
+  }
+}

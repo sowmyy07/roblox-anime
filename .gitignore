@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+.DS_Store
+
+# extracted reference frames (the ZIP itself is tracked)
+references/*/frames/
+
+# rendered output and intermediate frames
+output/**
+!output/.gitkeep
